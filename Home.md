@@ -1,5 +1,7 @@
 Index page layout:
 
+```
+
 * main: div row
 ** feed & enzymes: div col-md-6
 *** fiber: div row
@@ -42,3 +44,4 @@ Index page layout:
 *** GO: div col-md-1
 *** score: div col-md-5
 
+```
